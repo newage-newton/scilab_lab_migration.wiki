@@ -1,0 +1,1 @@
+The proposal is the first step towards a successful lab migration. The proposal can be submitted by filling the [lab migration proposal form](http://scilab.in/lab_migration/proposal). 
