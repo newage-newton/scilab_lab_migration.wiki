@@ -3,4 +3,4 @@
 + [Code Submission](./Code-Submission)  
 + [Dependency Files](./Dependency-Files)  
 + [Journal Upload](./Journal-Upload)  
-+ [Proposal Management](/Proposal-and-Code-Management)  
++ [Proposal Management](./Proposal-and-Code-Management)  
