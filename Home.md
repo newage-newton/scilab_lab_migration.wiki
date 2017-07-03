@@ -5,4 +5,4 @@ This module helps teachers migrate their labs from paid software such as MATLABÂ
 2. [Code Submission](./Code-Submission)  
 3. [Dependency Files](./Dependency-Files)  
 4. [Journal Upload](./Journal-Upload)  
-5. [Proposal Management](/Proposal-and-Code-Management)  
+5. [Proposal Management](./Proposal-and-Code-Management)  
