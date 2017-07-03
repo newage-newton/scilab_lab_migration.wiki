@@ -3,5 +3,8 @@ The proposal is the first step towards a successful lab migration. The proposal 
 + After the approval of the proposal by the admin the proposals for the solution are opened.
 ****************************************************************************************************************
 
-# Manage Proposals
+## Manage Proposals
 This interface is only for admins to review and approve/disapprove proposals. All the proposals appear here divided into different section according to their status.
+
+## Changes
+Earlier the proposer had the choice whether to display the solution or not. Now this in controlled by the admin, who can select the labs to display on the website from the completed lab migrations.
