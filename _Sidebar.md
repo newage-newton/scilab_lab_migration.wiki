@@ -1,4 +1,4 @@
-[Home]() 
+[Home](https://github.com/newage-newton/scilab_lab_migration/wiki/) 
 + [Lab Proposal](./Lab-Proposal)  
 + [Code Submission](./Code-Submission)  
 + [Dependency Files](./Dependency-Files)  
